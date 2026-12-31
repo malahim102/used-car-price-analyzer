@@ -1,7 +1,5 @@
 # Used Car Price Analyzer
 
-![App screenshot](screenshot.png)
-
 Probability & Statistics (CLO 3) project by Muhammad Malahim Bhatti. Built with Python, Tkinter, pandas, SciPy and Matplotlib.
 
 Choose a car make, model and year from 72,655 Pakistani used car listings, then:
